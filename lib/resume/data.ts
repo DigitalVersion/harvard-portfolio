@@ -134,7 +134,7 @@ const defaultResume: ResumeData = {
     { platform: "GitHub", username: "DigitalVersion", url: "https://github.com/DigitalVersion" },
   ],
   certifications: [
-    "Claude Certified Architect – Professional, Anthropic (issued Nov 2026, valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
+    "Claude Certified Architect – Professional, Anthropic (Nov 2026; score 943, pass mark 720; valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
     "Claude Certified Architect – Foundations, Anthropic (Nov 2026; score 898, pass mark 720) — verify: credly.com/badges/a735b404-59ee-4c5f-b6ce-d6ec3eefb490",
   ],
   achievements: [
@@ -397,7 +397,7 @@ const tiktokHealthcareResume: ResumeData = {
     },
   ],
   certifications: [
-    "Claude Certified Architect – Professional, Anthropic (issued Nov 2026, valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
+    "Claude Certified Architect – Professional, Anthropic (Nov 2026; score 943, pass mark 720; valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
     "Claude Certified Architect – Foundations, Anthropic (Nov 2026; score 898, pass mark 720) — verify: credly.com/badges/a735b404-59ee-4c5f-b6ce-d6ec3eefb490",
     "Certificate of Completion — Google Cloud Gen AI Academy APAC 2026, Cohort 3 (Hack2Skill)",
   ],
@@ -503,7 +503,7 @@ const merckMedicalAdvisorResume: ResumeData = {
   projects: [],
   codingProfiles: [],
   certifications: [
-    "Claude Certified Architect – Professional, Anthropic (issued Nov 2026, valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
+    "Claude Certified Architect – Professional, Anthropic (Nov 2026; score 943, pass mark 720; valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
     "Claude Certified Architect – Foundations, Anthropic (Nov 2026; score 898, pass mark 720) — verify: credly.com/badges/a735b404-59ee-4c5f-b6ce-d6ec3eefb490",
     "Certificate of Completion — Google Cloud Gen AI Academy APAC 2026, Cohort 3 (Hack2Skill)",
   ],
@@ -697,7 +697,7 @@ const bioinformaticsBdResume: ResumeData = {
   projects: [],
   codingProfiles: [],
   certifications: [
-    "Claude Certified Architect – Professional, Anthropic (issued Nov 2026, valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
+    "Claude Certified Architect – Professional, Anthropic (Nov 2026; score 943, pass mark 720; valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
     "Claude Certified Architect – Foundations, Anthropic (Nov 2026; score 898, pass mark 720) — verify: credly.com/badges/a735b404-59ee-4c5f-b6ce-d6ec3eefb490",
     "Certificate of Completion — Google Cloud Gen AI Academy APAC 2026, Cohort 3 (Hack2Skill)",
     "Biosafety certificate — Pasteur Institute (2021)",
@@ -815,7 +815,7 @@ const pacificInformaticsResume: ResumeData = {
   projects: [],
   codingProfiles: [],
   certifications: [
-    "Claude Certified Architect – Professional, Anthropic (issued Nov 2026, valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
+    "Claude Certified Architect – Professional, Anthropic (Nov 2026; score 943, pass mark 720; valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
     "Claude Certified Architect – Foundations, Anthropic (Nov 2026; score 898, pass mark 720) — verify: credly.com/badges/a735b404-59ee-4c5f-b6ce-d6ec3eefb490",
     "Certificate of Completion — Google Cloud Gen AI Academy APAC 2026, Cohort 3 (Hack2Skill)",
     "Biosafety certificate — Pasteur Institute (2021)",
@@ -935,7 +935,7 @@ const molecularResearcherResume: ResumeData = {
   projects: [],
   codingProfiles: [],
   certifications: [
-    "Claude Certified Architect – Professional, Anthropic (issued Nov 2026, valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
+    "Claude Certified Architect – Professional, Anthropic (Nov 2026; score 943, pass mark 720; valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
     "Claude Certified Architect – Foundations, Anthropic (Nov 2026; score 898, pass mark 720) — verify: credly.com/badges/a735b404-59ee-4c5f-b6ce-d6ec3eefb490",
     "Biosafety certificate — Pasteur Institute (2021)",
     "ORCID: 0000-0002-2706-9572",
@@ -1058,7 +1058,7 @@ const bioturingProductSpecialistResume: ResumeData = {
   projects: [],
   codingProfiles: [],
   certifications: [
-    "Claude Certified Architect – Professional, Anthropic (issued Nov 2026, valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
+    "Claude Certified Architect – Professional, Anthropic (Nov 2026; score 943, pass mark 720; valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
     "Claude Certified Architect – Foundations, Anthropic (Nov 2026; score 898, pass mark 720) — verify: credly.com/badges/a735b404-59ee-4c5f-b6ce-d6ec3eefb490",
     "Certificate of Completion — Google Cloud Gen AI Academy APAC 2026, Cohort 3 (Hack2Skill), cert ID 2026H2S09GCGENAIAPACC3-P00400",
     "Biosafety certificate — Pasteur Institute (2021)",
@@ -1201,7 +1201,7 @@ const whoEthicsInternResume: ResumeData = {
   projects: [],
   codingProfiles: [],
   certifications: [
-    "Claude Certified Architect – Professional, Anthropic (issued Nov 2026, valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
+    "Claude Certified Architect – Professional, Anthropic (Nov 2026; score 943, pass mark 720; valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
     "Claude Certified Architect – Foundations, Anthropic (Nov 2026; score 898, pass mark 720) — verify: credly.com/badges/a735b404-59ee-4c5f-b6ce-d6ec3eefb490",
     "Biosafety certificate — Pasteur Institute (2021)",
     "Certificate of Completion — Google Cloud Gen AI Academy APAC 2026, Cohort 3",
@@ -1345,7 +1345,7 @@ const abbottScienceContentResume: ResumeData = {
   projects: [],
   codingProfiles: [],
   certifications: [
-    "Claude Certified Architect – Professional, Anthropic (issued Nov 2026, valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
+    "Claude Certified Architect – Professional, Anthropic (Nov 2026; score 943, pass mark 720; valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
     "Claude Certified Architect – Foundations, Anthropic (Nov 2026; score 898, pass mark 720) — verify: credly.com/badges/a735b404-59ee-4c5f-b6ce-d6ec3eefb490",
     "Google Cloud Gen AI Academy APAC 2026, Cohort 3 — Certificate of Completion",
     "Biosafety certificate — Pasteur Institute (2021)",
@@ -1493,7 +1493,7 @@ const longchauLabOpsResume: ResumeData = {
     },
   ],
   certifications: [
-    "Claude Certified Architect – Professional, Anthropic (issued Nov 2026, valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
+    "Claude Certified Architect – Professional, Anthropic (Nov 2026; score 943, pass mark 720; valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
     "Claude Certified Architect – Foundations, Anthropic (Nov 2026; score 898, pass mark 720) — verify: credly.com/badges/a735b404-59ee-4c5f-b6ce-d6ec3eefb490",
     "Biosafety certificate — Pasteur Institute (2021)",
     "Top 50 HIS-COVID Innovations 2021 — Vietnam Ministry of Science and Technology (Entry No. 9)",
@@ -1883,7 +1883,7 @@ const isofhTrienKhaiResume: ResumeData = {
   projects: [],
   codingProfiles: [],
   certifications: [
-    "Claude Certified Architect – Professional, Anthropic (cấp 28/11/2026, hiệu lực tới 28/11/2027) — xác minh: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
+    "Claude Certified Architect – Professional, Anthropic (11/2026; 943 điểm, điểm đạt 720; hiệu lực tới 28/11/2027) — xác minh: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
     "Claude Certified Architect – Foundations, Anthropic (11/2026; 898 điểm, điểm đạt 720) — xác minh: credly.com/badges/a735b404-59ee-4c5f-b6ce-d6ec3eefb490",
     "Chứng chỉ an toàn sinh học — Viện Pasteur (2021)",
     "Chứng chỉ hoàn thành Google Cloud Gen AI Academy APAC 2026, Cohort 3",
