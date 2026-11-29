@@ -11,7 +11,7 @@ const defaultResume: ResumeData = {
     website: "https://hocvienai.help",
   },
   summary:
-    "Applied AI systems designer and medical laboratory scientist with an MMedSc from Kanazawa University, Japan. Built a barcode-based PCR traceability workflow that scaled CDC Vinh Long from under 300 to about 4,000 samples a day and cut turnaround time by roughly 40%. Now leads the OpenELIS Vietnam laboratory information system pilot, serves as Vietnamese Language Coordinator for OpenELIS Global, and works on practical AI agents and public-sector and SMB AI adoption.",
+    "Applied AI systems designer and medical laboratory scientist with an MMedSc from Kanazawa University, Japan. Built a barcode-based PCR traceability workflow that scaled CDC Vinh Long from under 300 to about 4,000 samples a day and cut turnaround time by roughly 40%. Now leads the OpenELIS Vietnam laboratory information system pilot, serves as Vietnamese Language Coordinator for OpenELIS Global, and works on practical AI agents and public-sector and SMB AI adoption. Holds Anthropic's Claude Certified Architect credentials (Professional and Foundations, 2026).",
   education: [
     {
       institution: "Kanazawa University, Japan",
@@ -133,7 +133,10 @@ const defaultResume: ResumeData = {
     { platform: "GitHub", username: "kanazawahere", url: "https://github.com/kanazawahere" },
     { platform: "GitHub", username: "DigitalVersion", url: "https://github.com/DigitalVersion" },
   ],
-  certifications: [],
+  certifications: [
+    "Claude Certified Architect – Professional, Anthropic (issued Nov 2026, valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
+    "Claude Certified Architect – Foundations, Anthropic (Nov 2026; score 898, pass mark 720) — verify: credly.com/badges/a735b404-59ee-4c5f-b6ce-d6ec3eefb490",
+  ],
   achievements: [
     "Vietnamese Language Coordinator, OpenELIS Global (Transifex), 2026 — invited by the Director of Product, OpenELIS Global (DIGI, University of Washington)",
     "Top 50 HIS-COVID Innovations 2021 — Vietnam Ministry of Science and Technology (Entry No. 9)",
@@ -394,6 +397,8 @@ const tiktokHealthcareResume: ResumeData = {
     },
   ],
   certifications: [
+    "Claude Certified Architect – Professional, Anthropic (issued Nov 2026, valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
+    "Claude Certified Architect – Foundations, Anthropic (Nov 2026; score 898, pass mark 720) — verify: credly.com/badges/a735b404-59ee-4c5f-b6ce-d6ec3eefb490",
     "Certificate of Completion — Google Cloud Gen AI Academy APAC 2026, Cohort 3 (Hack2Skill)",
   ],
 };
@@ -498,6 +503,8 @@ const merckMedicalAdvisorResume: ResumeData = {
   projects: [],
   codingProfiles: [],
   certifications: [
+    "Claude Certified Architect – Professional, Anthropic (issued Nov 2026, valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
+    "Claude Certified Architect – Foundations, Anthropic (Nov 2026; score 898, pass mark 720) — verify: credly.com/badges/a735b404-59ee-4c5f-b6ce-d6ec3eefb490",
     "Certificate of Completion — Google Cloud Gen AI Academy APAC 2026, Cohort 3 (Hack2Skill)",
   ],
   achievements: [
@@ -690,6 +697,8 @@ const bioinformaticsBdResume: ResumeData = {
   projects: [],
   codingProfiles: [],
   certifications: [
+    "Claude Certified Architect – Professional, Anthropic (issued Nov 2026, valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
+    "Claude Certified Architect – Foundations, Anthropic (Nov 2026; score 898, pass mark 720) — verify: credly.com/badges/a735b404-59ee-4c5f-b6ce-d6ec3eefb490",
     "Certificate of Completion — Google Cloud Gen AI Academy APAC 2026, Cohort 3 (Hack2Skill)",
     "Biosafety certificate — Pasteur Institute (2021)",
   ],
@@ -806,6 +815,8 @@ const pacificInformaticsResume: ResumeData = {
   projects: [],
   codingProfiles: [],
   certifications: [
+    "Claude Certified Architect – Professional, Anthropic (issued Nov 2026, valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
+    "Claude Certified Architect – Foundations, Anthropic (Nov 2026; score 898, pass mark 720) — verify: credly.com/badges/a735b404-59ee-4c5f-b6ce-d6ec3eefb490",
     "Certificate of Completion — Google Cloud Gen AI Academy APAC 2026, Cohort 3 (Hack2Skill)",
     "Biosafety certificate — Pasteur Institute (2021)",
   ],
@@ -924,6 +935,8 @@ const molecularResearcherResume: ResumeData = {
   projects: [],
   codingProfiles: [],
   certifications: [
+    "Claude Certified Architect – Professional, Anthropic (issued Nov 2026, valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
+    "Claude Certified Architect – Foundations, Anthropic (Nov 2026; score 898, pass mark 720) — verify: credly.com/badges/a735b404-59ee-4c5f-b6ce-d6ec3eefb490",
     "Biosafety certificate — Pasteur Institute (2021)",
     "ORCID: 0000-0002-2706-9572",
   ],
@@ -1045,6 +1058,8 @@ const bioturingProductSpecialistResume: ResumeData = {
   projects: [],
   codingProfiles: [],
   certifications: [
+    "Claude Certified Architect – Professional, Anthropic (issued Nov 2026, valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
+    "Claude Certified Architect – Foundations, Anthropic (Nov 2026; score 898, pass mark 720) — verify: credly.com/badges/a735b404-59ee-4c5f-b6ce-d6ec3eefb490",
     "Certificate of Completion — Google Cloud Gen AI Academy APAC 2026, Cohort 3 (Hack2Skill), cert ID 2026H2S09GCGENAIAPACC3-P00400",
     "Biosafety certificate — Pasteur Institute (2021)",
     "ORCID: 0000-0002-2706-9572",
@@ -1186,6 +1201,8 @@ const whoEthicsInternResume: ResumeData = {
   projects: [],
   codingProfiles: [],
   certifications: [
+    "Claude Certified Architect – Professional, Anthropic (issued Nov 2026, valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
+    "Claude Certified Architect – Foundations, Anthropic (Nov 2026; score 898, pass mark 720) — verify: credly.com/badges/a735b404-59ee-4c5f-b6ce-d6ec3eefb490",
     "Biosafety certificate — Pasteur Institute (2021)",
     "Certificate of Completion — Google Cloud Gen AI Academy APAC 2026, Cohort 3",
     "Top 50 HIS-COVID Innovations 2021 — Vietnam Ministry of Science and Technology (Entry No. 9)",
@@ -1328,6 +1345,8 @@ const abbottScienceContentResume: ResumeData = {
   projects: [],
   codingProfiles: [],
   certifications: [
+    "Claude Certified Architect – Professional, Anthropic (issued Nov 2026, valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
+    "Claude Certified Architect – Foundations, Anthropic (Nov 2026; score 898, pass mark 720) — verify: credly.com/badges/a735b404-59ee-4c5f-b6ce-d6ec3eefb490",
     "Google Cloud Gen AI Academy APAC 2026, Cohort 3 — Certificate of Completion",
     "Biosafety certificate — Pasteur Institute (2021)",
     "ORCID: 0000-0002-2706-9572",
@@ -1474,6 +1493,8 @@ const longchauLabOpsResume: ResumeData = {
     },
   ],
   certifications: [
+    "Claude Certified Architect – Professional, Anthropic (issued Nov 2026, valid to Nov 2027) — verify: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
+    "Claude Certified Architect – Foundations, Anthropic (Nov 2026; score 898, pass mark 720) — verify: credly.com/badges/a735b404-59ee-4c5f-b6ce-d6ec3eefb490",
     "Biosafety certificate — Pasteur Institute (2021)",
     "Top 50 HIS-COVID Innovations 2021 — Vietnam Ministry of Science and Technology (Entry No. 9)",
     "ORCID: 0000-0002-2706-9572",
@@ -1824,7 +1845,7 @@ const isofhTrienKhaiResume: ResumeData = {
     website: "https://github.com/DigitalVersion/OpenELIS-Vietnam",
   },
   summary:
-    "Cử nhân Kỹ thuật Xét nghiệm Y học (Đại học Y Dược Cần Thơ), Thạc sĩ Khoa học Y khoa (Đại học Kanazawa, Nhật Bản). Đang triển khai phần mềm quản lý xét nghiệm OpenELIS Global 2 cho một phòng xét nghiệm tư nhân tại Đồng Tháp: cài đặt, Việt hoá giao diện, kết nối 4 máy xét nghiệm, chạy song song với phần mềm cũ. Có 5 năm tại phòng xét nghiệm CDC Vĩnh Long: tự xây và đưa vào vận hành hệ truy xuất mẫu bằng mã vạch (khoảng 4.000 mẫu/ngày, xét nghiệm gộp mẫu; Top 50 HIS-COVID 2021), viết SOP và đào tạo người dùng. Hiểu quy trình khoa xét nghiệm và bệnh viện từ phía người làm chuyên môn.",
+    "Cử nhân Kỹ thuật Xét nghiệm Y học (Đại học Y Dược Cần Thơ), Thạc sĩ Khoa học Y khoa (Đại học Kanazawa, Nhật Bản). Đang triển khai phần mềm quản lý xét nghiệm OpenELIS Global 2 cho một phòng xét nghiệm tư nhân tại Đồng Tháp: cài đặt, Việt hoá giao diện, kết nối 4 máy xét nghiệm, chạy song song với phần mềm cũ. Có 5 năm tại phòng xét nghiệm CDC Vĩnh Long: tự xây và đưa vào vận hành hệ truy xuất mẫu bằng mã vạch (khoảng 4.000 mẫu/ngày, xét nghiệm gộp mẫu; Top 50 HIS-COVID 2021), viết SOP và đào tạo người dùng. Hiểu quy trình khoa xét nghiệm và bệnh viện từ phía người làm chuyên môn. Có chứng chỉ Claude Certified Architect của Anthropic (Professional và Foundations, 2026).",
   education: sisRdResume.education,
   experience: [sisOpenElis, sisSoKhcn, sisTuring, isofhCdc, sis2015],
   experienceGroups: [
@@ -1862,6 +1883,7 @@ const isofhTrienKhaiResume: ResumeData = {
   projects: [],
   codingProfiles: [],
   certifications: [
+    "Claude Certified Architect – Professional, Anthropic (cấp 28/11/2026, hiệu lực tới 28/11/2027) — xác minh: credly.com/badges/04a40aa0-4afb-43f7-b844-044c563aede4",
     "Claude Certified Architect – Foundations, Anthropic (11/2026; 898 điểm, điểm đạt 720) — xác minh: credly.com/badges/a735b404-59ee-4c5f-b6ce-d6ec3eefb490",
     "Chứng chỉ an toàn sinh học — Viện Pasteur (2021)",
     "Chứng chỉ hoàn thành Google Cloud Gen AI Academy APAC 2026, Cohort 3",
